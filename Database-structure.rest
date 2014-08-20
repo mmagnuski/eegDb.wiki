@@ -1,0 +1,17 @@
+Database structure
+^^^^^^^^^^^^^^^^^^
+
+The eegDb database is an ordinary MATLAB structure that contains a specific set of fields.
+
+`:warning:` In the following description we should divide the fields into necessary and optional (other types?).
+
+- ``filename`` - 
+- ``filepath`` -
+- etc.
+
+(or use a definition list)
+
+filename
+  Obligatory field...
+
+(BTW: how to create visible spaces, these are not displayed -     in rst?)
