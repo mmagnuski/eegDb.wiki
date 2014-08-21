@@ -19,7 +19,7 @@ Fields marked with:
   - :warning: if we decide on `chan` it could have `bad` field working as `badchan` did previously and later incorporate other fields for re-referencing, interpolation etc.
 - :warning: `epoch` - :question: how to differentiate `onesecepoch` from normal epoching?
 - :question: :warning: `reject` or `remove` - instead of `removed`
-- :warning: `ICA` - *structure* with _some stuff_ in it (for example `desc` - for component classification?)
+- :warning: `ICA` - *structure* with _some stuff_ in it (for example `desc` - for component classification?)  
   :question: `ICA.icaweights` or `ICA.weights` etc.?
 - :warning: `marks` - a structure grouping `userrem`, `autorem` etc. with following subfields:
   - `name` - *string*; name of the mark, for example: `muscle activity`
