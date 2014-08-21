@@ -1,4 +1,4 @@
-This is work in progress, previous database structure was [`ugly and stupid`](https://git.wiki.kernel.org/index.php/LinusTalk200705Transcript).
+:construction: This is work in progress, previous database structure was [`ugly and stupid`](https://git.wiki.kernel.org/index.php/LinusTalk200705Transcript).
 
 ##### Tasks
 - [ ] maybe separately describe subfields of fields that have subfields
