@@ -20,6 +20,7 @@ Fields marked with:
 - :warning: `epoch` - :question: how to differentiate `onesecepoch` from normal epoching?
 - :question: :warning: `reject` or `remove` - instead of `removed`
 - :warning: `ICA` - *structure* with _some stuff_ in it (for example `desc` - for component classification?)
+  :question: `ICA.icaweights` or `ICA.weights` etc.?
 - :warning: `marks` - a structure grouping `userrem`, `autorem` etc. with following subfields:
   - `name` - *string*; name of the mark, for example: `muscle activity`
   - `color` - *1 by 3 vector*; color of the mark in `[R, G, B]`, for example: `[0.8, 0.2, 0.4]`
