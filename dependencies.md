@@ -1,4 +1,7 @@
-'MATLAB\toolbox\database\database\'  
+**`'D:\MATLAB\toolbox\signal\signal\'`**  
+**`'D:\MATLAB\toolbox\signal\sigtools\'`**  
+**`'D:\MATLAB\toolbox\stats\stats\'`**  
+'D:\MATLAB\toolbox\database\database\'  
 'D:\MATLAB\toolbox\images\images\'  
 'D:\MATLAB\toolbox\matlab\audiovideo\'  
 'D:\MATLAB\toolbox\matlab\codetools\'  
@@ -38,6 +41,3 @@
 'D:\MATLAB\toolbox\shared\spcuilib\'  
 'D:\MATLAB\toolbox\shared\statslib\'  
 'D:\MATLAB\toolbox\shared\testmeaslib\'  
-**`'D:\MATLAB\toolbox\signal\signal\'`**  
-**`'D:\MATLAB\toolbox\signal\sigtools\'`**  
-**`'D:\MATLAB\toolbox\stats\stats\'`**  
