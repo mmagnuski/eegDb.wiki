@@ -15,20 +15,54 @@ Fields marked with:
 - `filepath` - *string* or *cell array of strings*; path to the file or cell array of filepaths (*why use multiple file paths?* - this will be a link)
 - `datainfo` - *structure*; info about the file and operations already performed
 - `filter`   - *vector*; filtering to use (in `v 0.1` this will be the default filtnew eeglab function, later we will allow for more flexibility)
-- :question: `chan` or `badchan` - describing channel operations:
-  - :warning: if we decide on `chan` it could have `bad` field working as `badchan` did previously and later incorporate other fields for re-referencing, interpolation etc.
+- `chan` describing channel operations
+  - has `bad` subfield working as `badchan` did previously 
+  - we can later incorporate other fields for re-referencing, interpolation etc.
 - :warning: `epoch` - :question: how to differentiate `onesecepoch` from normal epoching?
-- :question: :warning: `reject` or `remove` - instead of `removed`
-- :warning: `ICA` - *structure* with _some stuff_ in it (for example `desc` - for component classification?)  
+- :warning: `reject` - *structure*; informs about rejected epochs (`pre`, `post` and `all`)
+- :warning: `ICA` - *structure*; groups ICA-related fields (for example `icaweights` with ICA weights or `desc` - used for component tagging and classification)  
   :question: `ICA.icaweights` or `ICA.weights` etc.?
-- :warning: `marks` - a structure grouping `userrem`, `autorem` etc. with following subfields:
-  - `name` - *string*; name of the mark, for example: `muscle activity`
-  - `color` - *1 by 3 vector*; color of the mark in `[R, G, B]`, for example: `[0.8, 0.2, 0.4]`
-  - `value` - *N by 1 vector* (or in some future *N by S vector*); boolean vector (maybe in future for some visualisations also numerical vector - for probability/intensity of a mark) that tells whether each epoch (`N`) is marked or not. `S` would be samples allowing for sub-epoch marks.
-  - `decs` - *string*; optional description of the mark, for example `'marks extensive radioactive muscular activity, use with caution'`
-  - `auto` - *empty* or *structure*; fields used (in better future) for automatic marking 
-  - `more` - *empty* or *structure*; additional fields for futuristic more advanced marks (mark electrode in epoch for example)
+- :warning: `marks` - *structure*; describes marked epochs, groups previous `userrem`, `autorem` etc.
 - `notes` - *string*, nothing crazy here, at least in `v 0.1`
+
+
+#### The structure of subfields
+
+##### `datainfo` structure
+:construction: 
+
+##### `epoch` structure
+
+- `locked` - *logical*; differentiates between classic epoching (event-locked) and consecutive window epoching
+
+if `locked` is `true`:
+- `events`
+- `limits`
+
+if `locked` is `false`:
+- `winlen`
+- `distance`
+- other `onsecepoch` options
+
+##### `marks` structure
+
+- `name` - *string*; name of the mark, for example: `muscle activity`
+- `color` - *1 by 3 vector*; color of the mark in `[R, G, B]`, for example: `[0.8, 0.2, 0.4]`
+- `value` - *N by 1 vector* (or in some future *N by S vector*); boolean vector (maybe in future for some visualisations also numerical vector - for probability/intensity of a mark) that tells whether each epoch (`N`) is marked or not. `S` would be samples allowing for sub-epoch marks.
+- `decs` - *string*; optional description of the mark, for example `'marks extensive radioactive muscular activity, use with caution'`
+- `auto` - *empty* or *structure*; fields used (in better future) for automatic marking 
+- `more` - *empty* or *structure*; additional fields for futuristic more advanced marks (mark electrode in epoch for example)
+
+##### `ICA` structure
+- `icaweights`
+- `icasphere`
+- `icawinv`
+- `icachansind`
+- `remove`
+- `ifremove`
+- `desc`
+
+#### Speculations
 
 **optional or obligatory?**:
 - :warning: `cleanline` (instead of `usecleanline`) - *boolean* or *structure*; perform cleanline - yes/no or specific options to use.
@@ -36,9 +70,6 @@ Fields marked with:
 **optional**:
 - :question: `fun` - instead of `prefun`? this could be a structure with fields like `runBefore`, `functionHandle`, `arguments`, `eegAsArg` etc. (or their shorter forms: `run`, `h`, `eeg` etc.) - but this does not have to be implemented in `v 0.1`
 
-
-**Fields to move into `ICA`**:
-`icaweights`, `icasphere`, `icawinv`, `icachansind`, `ica_remove`, `ica_ifremove`, `ICA_desc`
 
 **Fields to move into `epoch`**:
 :question: `onesecepoch`, 
