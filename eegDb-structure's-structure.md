@@ -1,7 +1,7 @@
 :construction: This is work in progress, previous database structure was [`ugly and stupid`](https://git.wiki.kernel.org/index.php/LinusTalk200705Transcript).
 
 ##### Tasks
-- [ ] maybe separately describe subfields of fields that have subfields
+- [X] maybe separately describe subfields of fields that have subfields
 - [ ] some more stuff to do
 
 #### eegDb structure
@@ -28,32 +28,32 @@ Fields marked with:
 
 #### The structure of subfields
 
-##### `datainfo` structure
+##### `datainfo`
 :construction: 
 
-##### `epoch` structure
+##### `epoch`
 
-- `locked` - *logical*; differentiates between classic epoching (event-locked) and consecutive window epoching
+  - `locked` - *logical*; differentiates between classic epoching (event-locked) and consecutive window epoching
 
-if `locked` is `true`:
-- `events`
-- `limits`
+  if `locked` is `true`:
+  - `events`
+  - `limits`
 
 if `locked` is `false`:
 - `winlen`
 - `distance`
 - other `onsecepoch` options
 
-##### `marks` structure
-
+##### `marks` 
+*structure* of length equal to number of marks, where each cell has fields:
 - `name` - *string*; name of the mark, for example: `muscle activity`
 - `color` - *1 by 3 vector*; color of the mark in `[R, G, B]`, for example: `[0.8, 0.2, 0.4]`
 - `value` - *N by 1 vector* (or in some future *N by S vector*); boolean vector (maybe in future for some visualisations also numerical vector - for probability/intensity of a mark) that tells whether each epoch (`N`) is marked or not. `S` would be samples allowing for sub-epoch marks.
-- `decs` - *string*; optional description of the mark, for example `'marks extensive radioactive muscular activity, use with caution'`
+- `desc` - *string*; optional description of the mark, for example `'marks extensive radioactive muscular activity, use with caution'`
 - `auto` - *empty* or *structure*; fields used (in better future) for automatic marking 
 - `more` - *empty* or *structure*; additional fields for futuristic more advanced marks (mark electrode in epoch for example)
 
-##### `ICA` structure
+##### `ICA`
 - `icaweights`
 - `icasphere`
 - `icawinv`
