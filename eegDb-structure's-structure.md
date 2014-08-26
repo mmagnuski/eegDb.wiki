@@ -33,11 +33,11 @@ Fields marked with:
 
 ##### `epoch`
 
-  - `locked` - *logical*; differentiates between classic epoching (event-locked) and consecutive window epoching
+- `locked` - *logical*; differentiates between classic epoching (event-locked) and consecutive window epoching
 
-  if `locked` is `true`:
-  - `events`
-  - `limits`
+if `locked` is `true`:
+- `events`
+- `limits`
 
 if `locked` is `false`:
 - `winlen`
