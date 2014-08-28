@@ -19,14 +19,14 @@ myDb = eegDb_copybase(myDb, opt);
 ```
 
 #### Recovering a file with and without running `eeglab`
-In your scripting adventures you may often want to recover preprocessed files from raw data according to rules defined in `eegDb` structure. `recoverEEG` allows you to do precisely this. Below we recover EEG file defined in 12th record of `eegDb`.
+In your scripting adventures you may often want to recover preprocessed files from raw data according to rules defined in `eegDb` structure. [`recoverEEG`](https://github.com/mmagnuski/eegDb/wiki/recoverEEG) allows you to do precisely this. Below we recover EEG file defined in 12th record of `eegDb`.
 
 ```matlab
 EEG = recoverEEG(eegDb, 12);
 ```
 
 It's that simple! :smile:
-This way of recovering file runs `eeglab` GUI (if it was not present) and updates it with the recovered file - the file is added to the `datasets`. However, this is not what you would always want. For example if you wanted to recover the `EEG` structure in some function's local workspace you would prefer that eeglab GUI was not run and base workspace left alone. For this king of 'local' operations use keyword `local` in call to `recoverEEG`:
+This way of recovering file runs `eeglab` GUI (if it was not present) and updates it with the recovered file - the file is added to the `datasets`. However, this is not what you would always want. For example if you wanted to recover the `EEG` structure in some function's local workspace you would prefer that eeglab GUI was not run and base workspace left alone. For this king of 'local' operations use keyword `local` in call to [`recoverEEG`](https://github.com/mmagnuski/eegDb/wiki/recoverEEG):
 
 ```matlab
 EEG = recoverEEG(eegDb, 12, 'local');
