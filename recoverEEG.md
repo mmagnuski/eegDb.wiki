@@ -16,7 +16,7 @@ database unless asked to omit some of them
 (cleanline is omitted by default, if you want to
  run cleanline, add 'cleanline' to function keys)
 
-### optional key - value pairs:
+### optional key parameters:
 
 | key         | description        |
 |-------------|--------------------|
