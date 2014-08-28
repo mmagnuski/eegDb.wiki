@@ -18,7 +18,7 @@ opt.epoch.limits = [-0.75 1.5];
 myDb = eegDb_copybase(myDb, opt);
 ```
 
-#### Recovering a file without running `eeglab`
+#### Recovering a file with and without running `eeglab`
 In your scripting adventures you may often want to recover preprocessed files from raw data according to rules defined in `eegDb` structure. `recoverEEG` allows you to do precisely this. Below we recover EEG file defined in 12th record of `eegDb`.
 
 ```matlab
