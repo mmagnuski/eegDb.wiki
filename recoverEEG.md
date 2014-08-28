@@ -1,4 +1,3 @@
-
 ## recoverEEG
 **`recoverEEG`** recovers a file from raw data
 according to `eegDb` database
@@ -39,5 +38,6 @@ EEG = recoverEEG(eegDb, 2);
 ```
 
 ### see also 
+- [**`the code`**](https://github.com/mmagnuski/eegDb/blob/master/database%20operations/recoverEEG.m)
 - `ICAw_buildbase`
 - `winreject`
