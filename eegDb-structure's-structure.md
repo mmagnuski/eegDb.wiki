@@ -57,11 +57,13 @@ if `locked` is `false`:
 - `remove`
 - `ifremove`
 - `desc`
-
+  
 | 
 | 
 | 
 | 
+  
+\newline
 
 #### Discussion
 
