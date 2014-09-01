@@ -57,13 +57,9 @@ if `locked` is `false`:
 - `remove`
 - `ifremove`
 - `desc`
-  
-| 
- | 
- | 
- | 
-  
 
+ | 
+  
 #### Discussion
 
 This is the messy part, dont't read it, really.
