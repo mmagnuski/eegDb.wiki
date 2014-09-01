@@ -2,33 +2,29 @@
 
 ##### Tasks
 - [X] maybe separately describe subfields of fields that have subfields
-- [ ] some more stuff to do
+- [ ] finish and merge struct branch
+- [ ] clean up this doc and finish description of fields
 
 #### eegDb structure
-
-Fields marked with: 
-:warning: - are currently structured/working differenly and need to be changed.
-:question: : - are 'speculative' - that means they have not yet been decided upon and are merely ideas and visions of a better future.
 
 **Obligatory fields**:
 - `filename` - *string*; name of the file
 - `filepath` - *string* or *cell array of strings*; path to the file or cell array of filepaths (*why use multiple file paths?* - this will be a link)
 - `datainfo` - *structure*; info about the file and operations already performed
 - `filter`   - *vector*; filtering to use (in `v 0.1` this will be the default filtnew eeglab function, later we will allow for more flexibility)
-- `chan` describing channel operations
+- `chan` *structure*; describes channel operations
   - has `bad` subfield working as `badchan` did previously 
-  - we can later incorporate other fields for re-referencing, interpolation etc.
-- :warning: `epoch` - :question: how to differentiate `onesecepoch` from normal epoching?
-- :warning: `reject` - *structure*; informs about rejected epochs (`pre`, `post` and `all`)
-- :warning: `ICA` - *structure*; groups ICA-related fields (for example `icaweights` with ICA weights or `desc` - used for component tagging and classification)  
-  :question: `ICA.icaweights` or `ICA.weights` etc.?
-- :warning: `marks` - *structure*; describes marked epochs, groups previous `userrem`, `autorem` etc.
+  - later can incorporate other fields for re-referencing, interpolation etc.
+- `epoch` - *structure*; describes epoching that should be performed on the file
+- `reject` - *structure*; informs about rejected epochs (`pre`, `post` and `all`)
+- `ICA` - *structure*; groups ICA-related fields (for example `icaweights` with ICA weights or `desc` - used for component tagging and classification)  
+- `marks` - *structure*; describes marked epochs, groups previous `userrem`, `autorem` etc.
 - `notes` - *string*, nothing crazy here, at least in `v 0.1`
 
 
 #### The structure of subfields
 
-##### `datainfo`
+##### :exclamation: `datainfo`
 :construction: 
 
 ##### `epoch`
@@ -62,7 +58,20 @@ if `locked` is `false`:
 - `ifremove`
 - `desc`
 
-#### Speculations
+|
+|
+|
+|
+
+#### Discussion
+
+This is the messy part, dont't read it, really.
+
+:question: `ICA.icaweights` or `ICA.weights` etc.?
+
+Fields marked with: 
+:warning: - are currently structured/working differenly and need to be changed.
+:question: : - are 'speculative' - that means they have not yet been decided upon and are merely ideas and visions of a better future.
 
 **optional or obligatory?**:
 - :warning: `cleanline` (instead of `usecleanline`) - *boolean* or *structure*; perform cleanline - yes/no or specific options to use.
