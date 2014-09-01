@@ -59,11 +59,10 @@ if `locked` is `false`:
 - `desc`
   
 | 
-| 
-| 
-| 
+ | 
+ | 
+ | 
   
-\newline
 
 #### Discussion
 
