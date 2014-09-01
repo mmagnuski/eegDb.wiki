@@ -58,7 +58,6 @@ if `locked` is `false`:
 - `ifremove`
 - `desc`
 
- | 
   
 #### Discussion
 
