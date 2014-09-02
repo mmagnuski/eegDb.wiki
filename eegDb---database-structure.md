@@ -3,7 +3,7 @@ The eegDb database is an ordinary MATLAB structure that contains a specific set 
 
 ##### Tasks
 - [X] maybe separately describe subfields of fields that have subfields
-- [ ] finish and merge struct branch
+- [X] finish and merge struct branch
 - [ ] clean up this doc and finish description of fields
 
 #### eegDb structure
