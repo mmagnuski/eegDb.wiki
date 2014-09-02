@@ -1,4 +1,5 @@
-:construction: This is work in progress, previous database structure was [`ugly and stupid`](https://git.wiki.kernel.org/index.php/LinusTalk200705Transcript).
+The eegDb database is an ordinary MATLAB structure that contains a specific set of fields. 
+(previous database structure was [`ugly and stupid`](https://git.wiki.kernel.org/index.php/LinusTalk200705Transcript), this one is new and beautiful).
 
 ##### Tasks
 - [X] maybe separately describe subfields of fields that have subfields
