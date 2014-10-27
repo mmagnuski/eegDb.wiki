@@ -1,10 +1,8 @@
-The eegDb database is an ordinary MATLAB structure that contains a specific set of fields. 
-(previous database structure was [`ugly and stupid`](https://git.wiki.kernel.org/index.php/LinusTalk200705Transcript), this one is new and beautiful).
+The `eegDb` database is an ordinary MATLAB structure that contains a specific set of fields.  
+For example, see below what fields show up when inspecting `myDb`, which is an `eegDb` structure:
 
-##### Tasks
-- [X] maybe separately describe subfields of fields that have subfields
-- [X] finish and merge struct branch
-- [ ] clean up this doc and finish description of fields
+![](https://github.com/mmagnuski/eegDb/blob/master/docs/pics/struct_01.PNG)  
+Below you will find an explanation to all these fields - what they contain and what they mean.
 
 #### eegDb structure
 
@@ -59,7 +57,11 @@ if `locked` is `false`:
 - `ifremove`
 - `desc`
 
-  
+##### Tasks
+- [X] maybe separately describe subfields of fields that have subfields
+- [X] finish and merge struct branch
+- [ ] clean up this doc and finish description of fields
+ 
 #### Discussion
 
 This is the messy part, dont't read it, really.
