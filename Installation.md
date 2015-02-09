@@ -1,7 +1,7 @@
 ### Requirements
 #### **`MATLAB`**
 
-To use `eegDb` you should have `MATLAB` installed (version 2008a or newer should work). You can test your `MATLAB` version by running this code:
+To use `eegDb` you should have `MATLAB` installed (version 2008a or newer should work). You can test your `MATLAB` version by running:
 ```matlab
 f = figure();
 set(f, 'WindowKeyPressFcn', @(o, e) disp('It works!'));
