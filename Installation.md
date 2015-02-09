@@ -1,5 +1,6 @@
 ### Requirements
-**`MATLAB`**
+#### **`MATLAB`**
+
 To use `eegDb` you should have `MATLAB` installed (version 2008a or newer should work). You can test your `MATLAB` version by running this code:
 ```matlab
 f = figure();
@@ -9,7 +10,8 @@ close(f);
 ```
 If this piece of code runs without problems, you should be ok.
 
-**`eeglab`**
+#### **`eeglab`**
+
 You also need to have `eeglab` installed.
 
 
