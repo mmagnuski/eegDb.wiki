@@ -20,4 +20,25 @@ If this returns true that means at least one `eeglab` is available on your path.
 If you do not have `eeglab` installed (or on your path) you can follow [these instructions](http://sccn.ucsd.edu/eeglab/downloadtoolbox.html). 
 
 ### Installation
-...
+***download the ZIP***  
+The easiest way to install is to copy the repository to your local drive is to grab the zip file provided on the lower right of the [front page](https://github.com/mmagnuski/eegDb). It looks like this:  
+[[pics/tutorials/install01.PNG]]  
+Just click the `Download ZIP` button and unpack the zip wherever you want.  
+
+***clone with git***  
+If you are comfortable using git you can copy the repository using `git clone`:
+```git
+git clone https://github.com/mmagnuski/eegDb.git
+```
+But downloading ZIP is really OK if you are not familiar with git.
+
+***Add path***  
+Once you have copied `eegDb` you should make sure that the directory you copied the repository into (let's say it's `D:\TOOLS\eegDb\`) is on your matlab path:
+```matlab
+addpath('D:\TOOLS\eegDb\');
+```
+**add info on saving path** Then you can run `eegDb_setup` ans start having fun with `eegDb`!
+```matlab
+eegDb_setup();
+```
+:exclamation: Please note that you need to run `eegDb_setup` each time you restart matlab and start your work with `eegDb`. **(add some info here on creating project scripts that set up environment for a given project)**
