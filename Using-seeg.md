@@ -7,14 +7,14 @@ plt = seeg(EEG);
 ```
 
 ### Keybord and mouse interface
-The biggest difference from `eegplot` is that you do not see any buttons - almost the whole figure is used for signal display. Navigation is available through keybord however:
-:arrow_right: - go one unit (one epoch) further in time
-:arrow_left:  - go one unit (one epoch) back in time (yes, `seeg` allows for time-travel! :smile:)
+The biggest difference from `eegplot` is that you do not see any buttons - almost the whole figure is used for signal display. Navigation is available through keybord however:  
+:arrow_right: - go one unit (one epoch) further in time  
+:arrow_left:  - go one unit (one epoch) back in time (yes, `seeg` allows for time-travel! :smile:)  
 
-`seeg` allows you to mark signal in a variety of ways:
-`m` - choose currently used mark type
-`am` - add mark type
-`left mouse button` - clicking an epoch marks it with current mark type (note that you can mark one epoch with several marks)
+`seeg` allows you to mark signal in a variety of ways:  
+`m` - choose currently used mark type  
+`am` - add mark type  
+`left mouse button` - clicking an epoch marks it with current mark type (note that you can mark one epoch with several marks)  
 `shift + left mouse button` - mark all epochs since last mouse click with the current mark type.
 
 ### API
