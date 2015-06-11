@@ -1,5 +1,9 @@
 ### General Plan
 * what is it all about (presentation)
+
+* db-agnostic tools: `fastplot`, `compsgui`
+* `db_gui`
+
 * creating database (epochs, filtering) [*test*]
 * moving around, understanding the database gui
 * marking epochs
