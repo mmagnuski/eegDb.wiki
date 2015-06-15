@@ -1,17 +1,26 @@
-#### seeg
-`seeg` is a fast and convenient object-oriented alternative to `eegplot`.
+#### fastplot
+`fastplot` is a fast and convenient object-oriented alternative to `eegplot`.
 It is intended to be easy to work with not only through the gui commands and mouse clicks but also programmaticaly. 
-Starting up `seeg` is very easy:
+Starting up `fastplot` is very easy:
 ```matlab
-plt = seeg(EEG);
+plt = fastplot(EEG);
 ```
 
 ### Keybord and mouse interface
-The biggest difference from `eegplot` is that you do not see any buttons - almost the whole figure is used for signal display. Navigation is available through keybord however:  
+The biggest difference from `eegplot` is that you do not see any buttons - almost the whole figure is used for signal display. Navigation is available through keybord:  
 :arrow_right: - go one unit (one epoch) further in time  
-:arrow_left:  - go one unit (one epoch) back in time (yes, `seeg` allows for time-travel! :smile:)  
+:arrow_left:  - go one unit (one epoch) back in time (yes, `fastplot` allows for time-travel! :smile:)
 
-`seeg` allows you to mark signal in a variety of ways:  
+You can also navigate the signal vim-like:
+`h` - go back one unit
+`l` - go one unit forward
+`w` - go one window forward
+`b` - one window back
+Prefixing the movement with a number executes the movement command this many times.
+For example `4w` will move you four windows forward.
+
+
+`fastplot` allows you to mark signal in a variety of ways:  
 `m` - choose currently used mark type  
 `am` - add mark type  
 `left mouse button` - clicking an epoch marks it with current mark type (note that you can mark one epoch with several marks)  
@@ -30,6 +39,11 @@ You can also invoke movement commands this way:
 plt.move(2);
 ```
 
+Or use the `eval` method to pass a string that will be evaluated as if it was a series of key presses:
+```matlab
+plt.eval('3b');
+```
+
 ```matlab
 % adding new mark type
 new_mark.name = 'new mark';
@@ -38,13 +52,10 @@ plt.add_mark(new_mark);
 
 % select mark as currently active
 plt.use_mark('new mark');
-```
 
-Future options:
-```matlab
-plt.eval('3nm');
 % mark epochs
 plt.mark('reject', [1:3, 5, 8:10]);
+```
 
 plt.visible_epochs(); % or just plt.epochs()
 plt.visible_events(); % or just plt.events()
