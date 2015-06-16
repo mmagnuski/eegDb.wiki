@@ -11,11 +11,11 @@ The biggest difference from `eegplot` is that you do not see any buttons - almos
 :arrow_right: - go one unit (one epoch) further in time  
 :arrow_left:  - go one unit (one epoch) back in time (yes, `fastplot` allows for time-travel! :smile:)
 
-You can also navigate the signal vim-like:
-`h` - go back one unit
-`l` - go one unit forward
-`w` - go one window forward
-`b` - one window back
+You can also navigate the signal vim-like:  
+`h` - go back one unit  
+`l` - go one unit forward  
+`w` - go one window forward  
+`b` - one window back  
 Prefixing the movement with a number executes the movement command this many times.
 For example `4w` will move you four windows forward.
 
