@@ -1,5 +1,5 @@
 #### fastplot
-`fastplot` is a fast and convenient object-oriented alternative to `eegplot`.
+`fastplot` is a fast and convenient object-oriented signal plotter (an alternative to eeglab's `eegplot`).
 It is intended to be easy to work with not only through the gui commands and mouse clicks but also programmaticaly. 
 Starting up `fastplot` is very easy:
 ```matlab
