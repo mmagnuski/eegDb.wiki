@@ -1,23 +1,30 @@
 ### General Plan
-* what is it all about (presentation)
 
-* db-agnostic tools: `fastplot`, `compsgui`
-* `db_gui`
+##### Intro :railway_car: 
+* what is it all about (presentation :computer: )
+* `db_gui` (quick demo of basic options :computer: )
 
-* creating database (epochs, filtering) [*test*]
+##### Hands-on :hand: 
+* creating database (epochs, filtering)
 * moving around, understanding the database gui
 * marking epochs
 * rejecting marked epochs
 * ICA
 * component selection
-* running cleanline
+* :question: running cleanline
+
+##### More advanced :fire: 
+* db-agnostic tools: `fastplot`, `compsgui`
 * simple scripting
 
-* future directions, example: `eegplt` API
+##### Future directions :sunrise: :mount_fuji: 
+* AARdvark
+* automatic component classification (+tagging, +corrmap, etc.)
+* tempfiles
+* let's move to python/julia :smiley: 
 
-### ToDos
-- [ ] test basic `compexplore` workings
-OR:
+### ToDos :wrench: :hammer: 
+- [ ] info about marked comps
 - [ ] add spectrum / erpimage control
-- [ ] add signal comparison options (basic eegplt?)
 - [ ] add scatter
+- [ ] basic tempfiles (after epoching)
