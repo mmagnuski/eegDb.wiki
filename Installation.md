@@ -39,6 +39,6 @@ addpath('D:\TOOLS\eegDb\');
 ```
 **add info on saving path** Then you can run `eegDb_setup` ans start having fun with `eegDb`!
 ```matlab
-eegDb_setup();
+eegDb
 ```
-:exclamation: Please note that you need to run `eegDb_setup` each time you restart matlab and start your work with `eegDb`. **(add some info here on creating project scripts that set up environment for a given project)**
+:exclamation: Please note that you need to run `eegDb` each time you restart matlab and start your work with `eegDb`. **(add some info here on creating project scripts that set up environment for a given project)**
