@@ -4,26 +4,26 @@ We encourage **`eegDb`** users to try out scripting with our package.
 
 #### Building `eegDb` base without GUI
 
-To build an empty eegDb database we use `eegDb_buildbase` passing path to our `.set` files as the argument.
+To build an empty eegDb database we use `db_buildbase` passing path to our `.set` files as the argument.
 ```matlab
-myDb = eegDb_buildbase('C:\DATA\PhD\EEG\set\');
+myDb = db_buildbase('C:\DATA\PhD\EEG\set\');
 ```
-Modifying this structure is then simple with `eegDb_copybase`  
-> :warning: **Development note** it may be better to name the function something like `eegDb_changebase`, otherwise it may be counterintuitive for users to use `copybase` to change its content  
+Modifying this structure is then simple with `db_copybase`  
+> :warning: **Development note** it may be better to name the function something like `db_changebase`, otherwise it may be counterintuitive for users to use `copybase` to change its content  
 
 Here we set the filter to 1 Hz high-pass and set epoching to be performed relative to `'stimulus01'` and `'stimulus03'` event with certain time limits.
 ```matlab
 opt.filter = [1 0];
 opt.epoch.events = {'stimulus01', 'stimulus03'};
 opt.epoch.limits = [-0.75 1.5];
-myDb = eegDb_copybase(myDb, opt);
+myDb = db_copybase(myDb, opt);
 ```
 
 #### Recovering a file with and without running `eeglab`
-In your scripting adventures you may often want to recover preprocessed files from raw data according to rules defined in `eegDb` structure. [`recoverEEG`](https://github.com/mmagnuski/eegDb/wiki/recoverEEG) allows you to do precisely this. Below we recover EEG file defined in 12th record of `eegDb`.
+In your scripting adventures you may often want to recover preprocessed files from raw data according to rules defined in eegDb structure. [`recoverEEG`](https://github.com/mmagnuski/eegDb/wiki/recoverEEG) allows you to do precisely this. Below we recover EEG file defined in 12th record of `db` database.
 
 ```matlab
-EEG = recoverEEG(eegDb, 12);
+EEG = recoverEEG(db, 12);
 ```
 
 It's that simple! :smile:
